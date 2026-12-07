@@ -1,0 +1,14 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.apptoc
+*.listing
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+build*.log
+
+# Local previews
+preview/
