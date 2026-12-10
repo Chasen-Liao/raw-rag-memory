@@ -1,0 +1,21 @@
+version = "1.0"
+
+[metadata]
+id = "CASE-002-subagent-workflow-trace"
+name = "Subagent Workflow Trace and Partial Adoption Audit (SQLite WAL Concurrency)"
+description = "Reconstruct a multi-hop SQLite WAL deadlock fix across a parent session, three review subagent workflows, and two failed verification trials, separating adopted subagent findings from rejected ones."
+difficulty = "medium"
+category = "agent-memory"
+tags = ["raw-rag", "subagent-workflows", "provenance", "sqlite-wal", "graph-view"]
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 1200.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 4096
+storage_mb = 10240

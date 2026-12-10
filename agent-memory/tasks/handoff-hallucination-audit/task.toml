@@ -1,0 +1,21 @@
+version = "1.0"
+
+[metadata]
+id = "CASE-004-handoff-hallucination-audit"
+name = "Multi-Session Handoff Hallucination Audit (Webhook Dispatcher)"
+description = "Audit five sequential context-window handoffs where an unverified scope guess in session 2 was repeated until session 6 labeled it LOCKED DESIGN, separating verified requirements from unverified inferences with first-occurrence citations."
+difficulty = "hard"
+category = "agent-memory"
+tags = ["raw-rag", "handoff-audit", "hallucination-detection", "provenance", "graph-view"]
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 1200.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 4096
+storage_mb = 10240

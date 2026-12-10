@@ -12,3 +12,10 @@ build*.log
 
 # Local previews
 preview/
+
+# Python & pytest cache / local task workspaces
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.workspace/
+
